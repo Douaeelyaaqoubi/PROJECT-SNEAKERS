@@ -1,0 +1,73 @@
+header
+    display: flex
+    align-items: center
+    justify-content: space-between
+    margin: 1% 10%
+    border-bottom: solid 1px #d7d5d597
+    font-family: "Poppins", "Inter", "Montserrat", Arial, sans-serif;
+
+    div
+        display: flex
+        align-items: center
+        gap: 20%
+        
+        h1
+            color: balck
+            font-size: 2vw
+            font-weight: 800
+            letter-spacing: 3px
+
+    nav
+            display: flex
+            align-items: center
+            gap: 2vw
+    p
+        color: #928f8f
+    
+    div
+        display: flex
+        align-items: center
+        gap: 50px
+
+@media screen and (max-width: 768px)
+    header
+        // flex-direction: column
+        display: flex
+        align-items: flex-start
+        padding: 2% 5%
+        font-size: 10px
+        align-items: center
+        div
+            gap: 20px
+            
+        img
+            // display: none
+
+        nav
+            gap: 5%
+            width: 100%
+        h1
+            font-size: 5vw
+
+        // .actions
+        //     gap: 20px
+        //     width: 100%
+        //     justify-content: flex-start
+        
+
+
+@media(max-width: 768px)
+    header
+        padding: 5%
+        font-size: 14px
+
+        > div:first-child
+            gap: 20px
+
+        h1
+            font-size: 6vw
+
+        nav
+            display: none
+
+
